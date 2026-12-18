@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Página de prueba para desplegar una web estática en Cloudflare Pages.">
+  <title>Mi primera web | Prueba Cloudflare</title>
+  <style>
+    :root { --ink:#172033; --muted:#667085; --accent:#635bff; --bg:#f5f7fb; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,sans-serif; color:var(--ink); background:var(--bg); line-height:1.6; }
+    header { padding:22px max(6vw,24px); display:flex; justify-content:space-between; align-items:center; background:#fff; }
+    .logo { font-weight:800; letter-spacing:-.04em; }
+    nav a { color:var(--muted); text-decoration:none; margin-left:22px; font-size:.95rem; }
+    .hero { padding:92px 24px 84px; text-align:center; color:white; background:radial-gradient(circle at 80% 10%,#938cff,transparent 30%),linear-gradient(135deg,#25215c,#635bff); }
+    .eyebrow { text-transform:uppercase; letter-spacing:.16em; font-size:.75rem; font-weight:700; opacity:.8; }
+    h1 { font-size:clamp(2.5rem,7vw,5rem); line-height:1.04; letter-spacing:-.06em; margin:16px auto; max-width:850px; }
+    .hero p { max-width:620px; margin:18px auto 28px; color:#e7e5ff; font-size:1.1rem; }
+    .button { display:inline-block; padding:12px 20px; border-radius:999px; background:white; color:#342e9b; text-decoration:none; font-weight:700; }
+    main { max-width:1050px; margin:0 auto; padding:64px 24px; }
+    .intro { max-width:700px; margin-bottom:38px; }
+    h2 { font-size:2rem; letter-spacing:-.04em; margin:0 0 12px; }
+    .muted { color:var(--muted); }
+    .cards { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+    .card { background:#fff; padding:24px; border:1px solid #e8eaf1; border-radius:18px; box-shadow:0 8px 24px #17203308; }
+    .number { width:42px; height:42px; display:grid; place-items:center; border-radius:12px; background:#eeedff; color:var(--accent); font-weight:800; margin-bottom:18px; }
+    .card h3 { margin:0 0 8px; }
+    .contact { margin-top:58px; padding:32px; border-radius:20px; background:#eae9ff; }
+    footer { text-align:center; padding:26px; color:var(--muted); font-size:.9rem; }
+    @media (max-width:700px) { header { align-items:flex-start; gap:12px; flex-direction:column; } nav a { margin:0 16px 0 0; } .hero { padding:72px 22px; } .cards { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">MI WEB<span style="color:#635bff">.</span></div>
+    <nav aria-label="Navegación principal">
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="eyebrow">Mi primera página desplegada</div>
+    <h1>Hola, mundo.<br>Esta web ya está en Internet.</h1>
+    <p>Una pequeña página de prueba creada con HTML y CSS, lista para desplegarse en Cloudflare Pages.</p>
+    <a class="button" href="#proyectos">Ver contenido</a>
+  </section>
+
+  <main>
+    <section class="intro" id="sobre-mi">
+      <h2>Un poco sobre esta web</h2>
+      <p class="muted">Esta es una web estática: está construida únicamente con HTML y CSS. No necesita base de datos, PHP ni un servidor propio para funcionar.</p>
+    </section>
+
+    <section id="proyectos">
+      <h2>Proyectos de ejemplo</h2>
+      <p class="muted" style="margin-top:0;margin-bottom:22px">Más adelante puedes sustituir estas tarjetas por tus propios trabajos.</p>
+      <div class="cards">
+        <article class="card"><div class="number">01</div><h3>Proyecto tecnológico</h3><p class="muted">Una breve descripción de un proyecto o actividad que hayas desarrollado.</p></article>
+        <article class="card"><div class="number">02</div><h3>Diseño y modelado</h3><p class="muted">Añade aquí imágenes, planos, diseños 3D o documentación.</p></article>
+        <article class="card"><div class="number">03</div><h3>Desarrollo web</h3><p class="muted">Comparte páginas, herramientas o pequeños experimentos digitales.</p></article>
+      </div>
+    </section>
+
+    <section class="contact" id="contacto">
+      <h2>¿Hablamos?</h2>
+      <p class="muted">Este espacio puede incluir tu correo, tu CV y un enlace a LinkedIn.</p>
+      <a href="mailto:hola@ejemplo.com">hola@ejemplo.com</a>
+    </section>
+  </main>
+  <footer>Web de prueba · Hecha con HTML y CSS</footer>
+</body>
+</html>
